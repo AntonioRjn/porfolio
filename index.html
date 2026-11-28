@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Porfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Antonio <span>Porfolio.</span></a>
+            <ul class="nav-links">
+                <li><a href="#a-propos">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact" class="btn-nav">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<section class="hero-section">
+  <div class="hero-container">
+    
+    <!-- COLONNE GAUCHE : Texte et boutons -->
+    <div class="hero-content">
+      <div class="availability-badge">
+        Disponible pour un stage ou projet
+      </div>
+
+      <h1>
+        Salut, je suis <span>Antonio</span>.<br>
+        <h2>Développeur Full-Stack.</h2>
+      </h1>
+
+      <p>
+        Je conçois des applications web performantes, des systèmes embarqués
+        et des architectures réseau fiables.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projets" class="btn-primary">Voir mes projets</a>
+        <a href="#contact" class="btn-secondary">Me contacter</a>
+      </div>
+    </div>
+
+    <!-- COLONNE DROITE : Photo + Décors géométriques -->
+    <div class="hero-visual">
+      <!-- Halo lumineux en arrière-plan -->
+      <div class="bg-glow"></div>
+
+      <!-- Cercles fins décoratifs -->
+      <div class="deco-circle circle-large"></div>
+      <div class="deco-circle circle-medium"></div>
+      <div class="deco-ring ring-top-left"></div>
+      <div class="deco-ring ring-bottom-left"></div>
+      <div class="deco-dot-accent"></div>
+
+      <!-- Grille de petits points -->
+      <div class="deco-dots"></div>
+
+      <!-- Ta photo sans arrière-plan (PNG transparent) -->
+      <img src="ant.png" alt="Antonio - Développeur Full-Stack" class="hero-photo">
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- Section À propos -->
+    <section id="a-propos" class="section">
+        <h2 class="section-title">À propos</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>Etudiant en 3ème année à l'Institut Supérieur Polytechnique de Madagascar (ISPM).</p>
+                <p>Passionné par le développement logiciel, l'administration système et la robotique, j'aime créer des solutions concrètes et optimisées, capables de fonctionner même dans des environnements à faible connectivité.</p>
+                <p>De la conception de bases de données à l'interface utilisateur, je m'attache à écrire un code propre, maintenable et efficace.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <br><br><br><br><br><br><br>
+    <!-- Section Compétences -->
+    <section id="competences" class="section bg-alt">
+        <h2 class="section-title">Compétences Techniques</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Développement Web</h3>
+                <ul>
+                    <li>HTML5 / CSS3 (Flexbox, Grid)</li>
+                    <li>JavaScript / TypeScript</li>
+                    <li>PHP / Python (Flask, Django)</li>
+                    <li>MySQL / PostgreSQL / SQLite</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <h3>Systèmes & Réseaux</h3>
+                <ul>
+                    <li>Administration Linux (Debian)</li>
+                    <li>Configuration DNS, DHCP, Proxy</li>
+                    <li>Sécurité réseau & Pare-feu</li>
+                    <li>Maintenance matérielle & logicielle</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <h3>Embarqué & Programmation</h3>
+                <ul>
+                    <li>C / C# / Java</li>
+                    <li>Arduino / ESP32</li>
+                    <li>Git & GitHub</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+<br><br><br><br><br>
+    <!-- Section Projets -->
+    <section id="projets" class="section">
+        <h2 class="section-title">Mes Projets</h2>
+        <div class="projects-grid">
+            
+            <!-- Projet 1 -->
+            <article class="project-card">
+                <div class="project-info">
+                    <span class="tag">Web App • Offline-First</span>
+                    <h3>Logiciel de Gestion de Forage</h3>
+                    <p>Application complète de suivi de chantiers, gestion de flotte, logistique carburant et rapports journaliers avec synchronisation locale.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>SQLite</span>
+                        <span>HTML/CSS</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Projet 2 -->
+            <article class="project-card">
+                <div class="project-info">
+                    <span class="tag">E-Commerce</span>
+                    <h3>Boutique & Dashboard Produits</h3>
+                    <p>Plateforme de vente en ligne avec interface d'administration pour la gestion des stocks et des commandes.</p>
+                    <div class="project-tech">
+                        <span>HTML/CSS</span>
+                        <span>JavaScript</span>
+                        <span>Firebase</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Projet 3 -->
+            <article class="project-card">
+                <div class="project-info">
+                    <span class="tag">Robotique & IoT</span>
+                    <h3>Trieuse Automatique par Couleur</h3>
+                    <p>Système embarqué utilisant deux microcontrôleurs communicant en I2C, un servomoteur et une caméra pour trier des objets en temps réel.</p>
+                    <div class="project-tech">
+                        <span>C++ / Arduino</span>
+                        <span>Python</span>
+                        <span>I2C</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+  <div class="contact-container">
+    
+    <br><br>
+    <!-- En-tête -->
+    <div class="contact-header">
+      <h2>Me Contacter</h2>
+      <div class="underline"></div>
+      <p>Un projet, une opportunité de stage ou une question ? Envoie-moi un message directement.</p>
+    </div>
+
+    <!-- Contenu principal : Infos à gauche + Formulaire à droite -->
+    <div class="contact-grid">
+      
+      <!-- COLONNE GAUCHE : Tes informations -->
+      <div class="contact-info">
+        <h3>Mes coordonnées</h3>
+        <p class="info-intro">Tu peux aussi me contacter directement ou me retrouver sur mes réseaux :</p>
+
+        <ul class="info-list">
+          <li>
+            <strong>Téléphone :</strong>
+            <a href="tel:+261383696157">+261 38 36 961 57</a>
+          </li>
+          <li>
+            <strong>Email :</strong>
+            <a href="mailto:andrianantenaina481@gmail.com">andrianantenaina481@gmail.com</a>
+          </li>
+          <li>
+            <strong>Localisation :</strong>
+            <span>Antananarivo, Madagascar</span>
+          </li>
+        </ul>
+
+        <!-- Réseaux sociaux -->
+        <div class="social-links">
+          <a href="https://facebook.com/ton-profil" target="_blank" rel="noopener noreferrer" class="social-btn">
+            Facebook
+          </a>
+          <a href="https://instagram.com/ton-profil" target="_blank" rel="noopener noreferrer" class="social-btn">
+            Instagram
+          </a>
+          <a href="https://github.com/ton-profil" target="_blank" rel="noopener noreferrer" class="social-btn">
+            GitHub
+          </a>
+        </div>
+      </div>
+
+      <!-- COLONNE DROITE : Ton formulaire existant -->
+      <form action="#" method="POST" class="contact-form">
+        <input type="text" name="nom" placeholder="Ton nom" required>
+        <input type="email" name="email" placeholder="Ton email" required>
+        <textarea name="message" rows="5" placeholder="Ton message..." required></textarea>
+        <button type="submit">Envoyer le message</button>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+    <footer>
+        <p>© 2026 Antonio.</p>
+    </footer>
+
+</body>
+</html>
